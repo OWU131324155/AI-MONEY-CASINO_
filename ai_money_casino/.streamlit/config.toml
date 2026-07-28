@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#d4af37"
+backgroundColor = "#0b0b0f"
+secondaryBackgroundColor = "#14141c"
+textColor = "#f2f2f2"
+font = "sans serif"
+
+[client]
+# 右上のハンバーガーメニュー(Settings/テーマ切替など)を非表示にする。
+# これにより、ユーザーが誤ってライトモードに切り替えることも無くなる。
+toolbarMode = "minimal"
+
+[server]
+enableCORS = false
+enableXsrfProtection = false
